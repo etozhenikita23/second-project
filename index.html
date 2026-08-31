@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,17 +10,16 @@
     <div class="body-side-menu">
         <header class="header-mobile-menu side-menu">
             <button 
-            class="burger-button-exit button"
+            class="close-menu-button button"
             type="button">
                 <img 
                 src="./icons/exit.svg" 
                 alt="exit button">
             </button>
-            <div class="logo-cps">
-                <img 
+            <img 
                 src="./icons/logo.svg" 
+                class="logo-cps"
                 alt="logo cps">
-            </div>
             <button 
             class="search-button button"
             type="button">
@@ -30,70 +29,42 @@
             </button>
         </header>
         <main class="main-mobile-menu side-menu">
-            <div class="link-1 link"> 
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-1" type="button">
-                    Ремонт техники
-                </button>
-            </div>
-            <div class="link-2 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-2" type="button">
-                    Услуги и сервисы
-                </button>
-            </div>
-            <div class="link-3 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-3" type="button">
-                    Корпоративным клиентам
-                </button>
-            </div>
-            <div class="link-4 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-4" type="button">
-                    Продавцам техники
-                </button>
-            </div>
-            <div class="link-5 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-5" type="button">
-                    Партнерам
-                </button>
-            </div>
-            <div class="link-6 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-6" type="button">
-                    Производителям
-                </button>
-            </div>
-            <div class="link-7 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-7" type="button">
-                    Наши сервисные центры
-                </button>
-            </div>
-            <div class="link-8 link">
-                <img class="highlight-side-menu"
-                src="./icons/highlight.svg" 
-                alt="">
-                <button class="button-main-mobile-menu button-8" type="button">
-                    Контакты
-                </button>
-            </div>
+            <nav class="navigation-menu" aria-label="Основное меню">
+                <ul class="menu-list">
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Ремонт техники</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Услуги и сервисы</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Корпоративным клиентам</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Продавцам техники</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Партнерам</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Производителям</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Наши сервисные центры</a>
+                    </li>
+                    <li class="nav-list">
+                        <img class="highlight-side-menu" src="./icons/highlight.svg" alt="highlight">
+                        <a href="#">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
         </main>
         <footer class="footer-mobile-menu side-menu">
             <div class="footer-flex">
@@ -123,9 +94,9 @@
                 <a class="mail" href="mailto:mail@cps.com">mail@cps.com</a>
                 <a class="tel" href="tel:+78008908900">8 800 890 8900</a>
                 <div class="language-change">
-                    <button class="language-change-button ru-button" onclick="changeLanguage('ru')">RU</button>
-                    <button class="language-change-button en-button" onclick="changeLanguage('en')">EN</button>
-                    <button class="language-change-button zh-button" onclick="changeLanguage('zh')">CH</button>
+                    <button class="language-change-button ru-button">RU</button>
+                    <button class="language-change-button en-button">EN</button>
+                    <button class="language-change-button zh-button">CH</button>
                 </div>
             </div>
         </footer>
